@@ -20,5 +20,6 @@ public class SongsInfoController {
     @GetMapping("/songs")
     public List<Map<String, Object>> getSongs() {
         return songsInfoService.getAllSongs();
+
     }
 }
